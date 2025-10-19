@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundalab - Promociones y Descuentos</title>
+    <link rel="stylesheet" href="CSS/estilo.css"> 
+
+</head>
+<body>
+
+    <header class="main-header">
+        <h1 class="logo">Fundalab</h1>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-item">Fundas</a>
+            <a href="accesorios.html" class="nav-item">Accesorios</a>
+            <a href="nosotros.html" class="nav-item">Nosotros</a>
+            <a href="promociones.html" class="nav-item">Promociones</a>
+            <a href="ayuda.html" class="nav-item">Ayuda</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <h2 class="section-title">Calculadora de Promociones</h2>
+        
+        <div class="promo-container">
+            <h3>Selecciona tus Productos para calcular el Descuento:</h3>
+            
+            <div class="product-selector">
+                <label for="funda-select">Seleccionar Fundas:</label>
+                <select id="funda-select" multiple onchange="calcularPromocion()">
+                    <option value="0">--- No seleccionar ---</option>
+                    <option value="34.99">Funda 17 Pro Max Marrón ($34.99)</option>
+                    <option value="32.50">Funda 17 Pro Negra ($32.50)</option>
+                    <option value="29.99">Funda 17 Violeta ($29.99)</option>
+                </select>
+                <small>Mantén Ctrl/Cmd presionado para seleccionar múltiples.</small>
+            </div>
+
+            <div class="product-selector">
+                <label for="accesorio-select">Seleccionar Accesorios:</label>
+                <select id="accesorio-select" multiple onchange="calcularPromocion()">
+                    <option value="0">--- No seleccionar ---</option>
+                    <option value="69.99">Cargaor para mesa ($69.99)</option>
+                    <option value="45.00">Cargador Magnetico ($45.00)</option>
+                    <option value="39.99">Wallet Magnética ($39.99)</option>
+                </select>
+            </div>
+            
+            <div class="calculation-area">
+                <h3>Resultado del Cálculo</h3>
+                <p>Subtotal: <strong id="subtotal">$0.00</strong></p>
+                <p>Descuento Aplicado: <strong id="descuento" class="discount">0%</strong></p>
+                <p>Ahorro Total: <strong id="ahorro-total">$0.00</strong></p>
+                <p>Total a Pagar: <strong id="total-pagar">$0.00</strong></p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>Contactanos</p>
+        <p>Mail: <a href="mailto:fundalab@gmail.com">fundalab@gmail.com</a></p>
+    </footer>
+
+    <script src="script.js"></script> 
+
+</body>
+</html>

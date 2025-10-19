@@ -370,6 +370,51 @@ body {
     padding-left: 0;
 }
 
+        .promo-container {
+            max-width: 700px;
+            margin: 20px auto;
+            padding: 20px;
+            text-align: left;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .product-selector {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+        .product-selector label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .product-selector select {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .calculation-area {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+        }
+        .calculation-area p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        .calculation-area strong {
+            font-size: 20px;
+            color: #4a86e8; 
+        }
+        .discount {
+            color: #28a745; 
+            font-weight: bold;
+        }
+
 @media (max-width: 768px) {
     .main-nav {
         flex-direction: column; 
